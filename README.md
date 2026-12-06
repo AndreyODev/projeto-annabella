@@ -1,6 +1,6 @@
 # Projeto Anna Bella
 
-Site estático de quatro páginas sobre uma personalidade fictícia, "Anna Bella", feito com HTML e CSS como exercício de estrutura de páginas e navegação.
+Site estático de quatro páginas sobre "Anna Bella" (nome usado no site), feito com HTML e CSS como exercício de estrutura de páginas e navegação.
 
 ## Páginas
 
